@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星空占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Home Screen -->
+        <div id="home-screen" class="screen active">
+            <h1>🔮 神秘星空占卜 🔮</h1>
+            <p>探索未知的命運，揭開今日的運勢面紗。<br>只需輕觸，宇宙的訊息將為你展現。</p>
+            <div class="canvas-container">
+                <canvas id="magic-circle" width="220" height="220"></canvas>
+            </div>
+            <button id="draw-btn" class="primary-btn">抽取今日運勢</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h2 id="result-title">運勢類型</h2>
+            <div class="result-content">
+                <div class="aspect">
+                    <h3>💼 工作</h3>
+                    <p id="result-work">工作說明</p>
+                </div>
+                <div class="aspect">
+                    <h3>📚 學業</h3>
+                    <p id="result-study">學業說明</p>
+                </div>
+                <div class="aspect">
+                    <h3>❤️ 愛情</h3>
+                    <p id="result-love">愛情說明</p>
+                </div>
+                <div class="aspect">
+                    <h3>💰 金錢</h3>
+                    <p id="result-money">金錢說明</p>
+                </div>
+            </div>
+            <div class="conclusion">
+                <p id="result-conclusion">結語</p>
+            </div>
+            <button id="retry-btn" class="secondary-btn">✨ 再占卜一次 ✨</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
